@@ -16,3 +16,12 @@ try {
 } catch (InvalidArgumentException $e) {
     echo "Rejected: " . $e->getMessage() . "\n";
 }
+    $student->setName("   Nana Banyin   ");
+echo "Name: " . $student->getName() . "\n";
+
+try {
+    $student->setName("   ");
+} catch (InvalidArgumentException $e) {
+    echo "Rejected: " . $e->getMessage() . "\n";
+}
+    
